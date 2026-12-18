@@ -1,0 +1,33 @@
+:root{color-scheme:dark;--ink:#0f172a;--paper:#f7f4ee;--soft:#c4ccdf;--link:#dac3ff;--line:#364158}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:#f8fafc;font:1.125rem/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--link);text-underline-offset:.17em;text-decoration-thickness:.09em}
+a:hover{color:#fff}
+a:focus-visible{outline:3px solid #facc15;outline-offset:5px}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px max(5vw,20px);font-size:1rem}
+nav{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);color:var(--soft);margin-top:72px}
+.logo{font-size:1.3rem;font-weight:900;letter-spacing:-.035em;color:white;text-decoration:none}
+.logo span{color:#c084fc}
+main{width:min(92%,62rem);margin:clamp(36px,6vw,78px) auto 0}
+header,.body{width:min(100%,42rem);margin-inline:auto}
+.kicker{font-size:.84rem;letter-spacing:.14em;font-weight:700;color:var(--link);text-transform:uppercase}
+h1,h2,h3,p,blockquote,figure{margin:0}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(2.25rem,5.2vw,4rem);line-height:1.06;letter-spacing:-.045em;margin-block:14px 22px}
+.lead{color:var(--soft);font-size:clamp(1.15rem,2.1vw,1.37rem);line-height:1.55}
+.byline{font-size:.95rem;color:var(--soft);margin-block:24px 36px}
+figure{max-width:54rem;margin:36px auto 42px}
+img{display:block;width:100%;height:auto;background:var(--paper)}
+figcaption{font-size:.93rem;color:var(--soft);margin-top:10px}
+h2{margin:2em 0 .6em;font-size:clamp(1.5rem,3vw,2.05rem);line-height:1.2;letter-spacing:-.025em}
+p+p,li+li{margin-top:1em}
+li::marker{font-weight:700;color:var(--link)}
+ol{padding-left:1.4em}
+blockquote{padding:1.2em 1.4em;background:#1a2740;border-left:4px solid #c084fc;margin:1.25em 0}
+blockquote strong{display:block;color:var(--link);margin-bottom:.45em}
+aside{border-top:1px solid var(--line);padding-top:1.2em;margin-top:2.3em;color:var(--soft);font-size:1rem}
+.listing{margin:40px auto 0;width:min(100%,42rem)}
+.listing h2{margin:.4em 0}
+.listing p{margin:.7em 0}
+@media(max-width:600px){main{width:calc(100% - 40px)}body{font-size:1.05rem}figure img{width:calc(100% + 40px);margin-left:-20px}blockquote{padding:1em}.logo{font-size:1.12rem}}

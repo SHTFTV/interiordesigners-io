@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Studio notes | InteriorDesigners.io</title>
+    <link>https://interiordesigners.io/blog</link>
+    <atom:link href="https://interiordesigners.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical notes for interior design studios.</description>
+    <language>en-CA</language>
+    <item>
+      <title>What a dining room portfolio page should tell a client</title>
+      <link>https://interiordesigners.io/blog/dining-room-portfolio</link>
+      <guid isPermaLink="true">https://interiordesigners.io/blog/dining-room-portfolio</guid>
+      <description>A worked example for interior design studios, from a project caption to a useful enquiry.</description>
+      <pubDate>Fri, 18 Dec 2026 19:04:25 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
